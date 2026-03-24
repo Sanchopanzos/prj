@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -16,7 +17,7 @@
         <nav>
             <ul>
                 <li><a href="{{ route('home') }}">Главная</a></li>
-                <li><a href="{{ route('arrays') }}">Массивы</a></li>
+                <li><a href="{{ route('array') }}">Массивы</a></li>
             </ul>
         </nav>
     </header>
